@@ -1,0 +1,12 @@
+{
+  "key": "emberwash",
+  "model": "Ember",
+  "mode": "Wash",
+  "slots": [
+    "level",
+    "red",
+    "green",
+    "blue"
+  ],
+  "note": "A four-slot colour wash. Linking is permitted only under the show desk policy."
+}

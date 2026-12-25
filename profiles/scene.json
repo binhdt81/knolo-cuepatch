@@ -1,0 +1,15 @@
+{
+  "key": "emberscene",
+  "model": "Ember",
+  "mode": "Scene",
+  "slots": [
+    "level",
+    "red",
+    "green",
+    "blue",
+    "white",
+    "reserved",
+    "scene"
+  ],
+  "note": "Reserve the full footprint. Even the unused slot between white and scene occupies an address."
+}

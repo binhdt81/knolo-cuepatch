@@ -1,0 +1,196 @@
+[
+  {
+    "name": "Four slots fit before the soloist",
+    "plan": [
+      {
+        "id": "wash",
+        "profile": "emberwash",
+        "universe": 1,
+        "start": 101
+      },
+      {
+        "id": "spot",
+        "profile": "pinspot",
+        "universe": 1,
+        "start": 105
+      }
+    ],
+    "expected": "CLEAR"
+  },
+  {
+    "name": "Same start after a mode change",
+    "plan": [
+      {
+        "id": "wash",
+        "profile": "emberscene",
+        "universe": 1,
+        "start": 101
+      },
+      {
+        "id": "spot",
+        "profile": "pinspot",
+        "universe": 1,
+        "start": 105
+      }
+    ],
+    "expected": "BLOCK",
+    "move": "spot",
+    "nearest": 108
+  },
+  {
+    "name": "Linked twins",
+    "plan": [
+      {
+        "id": "A",
+        "profile": "emberwash",
+        "universe": 1,
+        "start": 101,
+        "link": "twins"
+      },
+      {
+        "id": "B",
+        "profile": "emberwash",
+        "universe": 1,
+        "start": 101,
+        "link": "twins"
+      }
+    ],
+    "expected": "CLEAR"
+  },
+  {
+    "name": "Same width but different slot order",
+    "plan": [
+      {
+        "id": "A",
+        "profile": "emberwash",
+        "universe": 1,
+        "start": 101,
+        "link": "twins"
+      },
+      {
+        "id": "B",
+        "profile": "glowwash",
+        "universe": 1,
+        "start": 101,
+        "link": "twins"
+      }
+    ],
+    "expected": "BLOCK"
+  },
+  {
+    "name": "Unlinked substitution",
+    "plan": [
+      {
+        "id": "house",
+        "profile": "emberwash",
+        "universe": 1,
+        "start": 101
+      },
+      {
+        "id": "guest",
+        "profile": "glowwash",
+        "universe": 1,
+        "start": 101
+      }
+    ],
+    "expected": "BLOCK",
+    "move": "guest",
+    "nearest": 97
+  },
+  {
+    "name": "Move only the universe",
+    "plan": [
+      {
+        "id": "house",
+        "profile": "emberwash",
+        "universe": 1,
+        "start": 101
+      },
+      {
+        "id": "guest",
+        "profile": "glowwash",
+        "universe": 2,
+        "start": 101
+      }
+    ],
+    "expected": "CLEAR"
+  },
+  {
+    "name": "Reserved slot occupied",
+    "plan": [
+      {
+        "id": "wash",
+        "profile": "emberscene",
+        "universe": 1,
+        "start": 1
+      },
+      {
+        "id": "spot",
+        "profile": "pinspot",
+        "universe": 1,
+        "start": 6
+      }
+    ],
+    "expected": "BLOCK",
+    "move": "spot",
+    "nearest": 8
+  },
+  {
+    "name": "Last slot exact fit",
+    "plan": [
+      {
+        "id": "wash",
+        "profile": "emberscene",
+        "universe": 1,
+        "start": 506
+      }
+    ],
+    "expected": "CLEAR"
+  },
+  {
+    "name": "No automatic wrap",
+    "plan": [
+      {
+        "id": "wash",
+        "profile": "emberscene",
+        "universe": 1,
+        "start": 507
+      }
+    ],
+    "expected": "BLOCK",
+    "move": "wash",
+    "nearest": 506
+  },
+  {
+    "name": "Unlisted fixture",
+    "plan": [
+      {
+        "id": "loan",
+        "profile": "unknown",
+        "universe": 1,
+        "start": 1
+      }
+    ],
+    "expected": "HOLD"
+  },
+  {
+    "name": "A common label cannot excuse an offset",
+    "plan": [
+      {
+        "id": "A",
+        "profile": "emberwash",
+        "universe": 1,
+        "start": 3,
+        "link": "duo"
+      },
+      {
+        "id": "B",
+        "profile": "emberwash",
+        "universe": 1,
+        "start": 4,
+        "link": "duo"
+      }
+    ],
+    "expected": "BLOCK"
+  }
+]

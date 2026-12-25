@@ -1,0 +1,21 @@
+{
+  "name": "cuepatch",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "license": "Apache-2.0",
+  "engines": {
+    "node": ">=22.18.0 <23 || >=24.2.0"
+  },
+  "scripts": {
+    "test": "node --test test.mjs",
+    "build": "node build.mjs",
+    "capture": "node capture.mjs",
+    "verify": "node verify.mjs"
+  },
+  "dependencies": {
+    "@knolo/cli": "6.2.13",
+    "@knolo/core": "6.2.7",
+    "@knolo/mcp": "0.2.6"
+  }
+}

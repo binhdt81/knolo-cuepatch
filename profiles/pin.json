@@ -1,0 +1,9 @@
+{
+  "key": "pinspot",
+  "model": "Pin",
+  "mode": "Spot",
+  "slots": [
+    "level"
+  ],
+  "note": "Single desk-controlled intensity slot. No wrap to the next universe."
+}

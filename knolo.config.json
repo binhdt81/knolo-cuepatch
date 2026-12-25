@@ -1,0 +1,15 @@
+{
+  "version": 1,
+  "sources": [
+    {
+      "name": "cuepatch",
+      "path": "./profiles"
+    }
+  ],
+  "output": {
+    "path": "./.run/source.knolo"
+  },
+  "query": {
+    "topK": 5
+  }
+}

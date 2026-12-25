@@ -1,0 +1,14 @@
+[
+  {
+    "id": "house",
+    "profile": "emberwash",
+    "universe": 1,
+    "start": 101
+  },
+  {
+    "id": "guest",
+    "profile": "glowwash",
+    "universe": 1,
+    "start": 101
+  }
+]

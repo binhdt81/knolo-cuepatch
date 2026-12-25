@@ -1,0 +1,12 @@
+{
+  "key": "glowwash",
+  "model": "Glow",
+  "mode": "Wash",
+  "slots": [
+    "red",
+    "green",
+    "blue",
+    "level"
+  ],
+  "note": "Same width as the Ember Wash, but level is last. Do not substitute a receiver merely because both use four slots."
+}
